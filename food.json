@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Elena ",
+    "email": "eguo33@eastsideprep.org",
+    "food": "Sandwich",
+    "quantity": 1,
+    "total price": 5,
+    "date": "3-Nov",
+    "time": "12:45",
+    "category": "Snack"
+  },
+  {
+    "name": "Victoria",
+    "email": "vayala@eastsideprep.org",
+    "food": "Salmi Box",
+    "quantity": 2,
+    "total price": 4,
+    "date": "2-Nov",
+    "time": "11:34",
+    "category": "Snack"
+  },
+  {
+    "name": "Adriene",
+    "email": "aburst@eastsideprep.org",
+    "food": "Gatorade",
+    "quantity": 1,
+    "total price": 2,
+    "date": "6-Nov",
+    "time": "11:40",
+    "category": "Drink"
+  },
+  {
+    "name": "Joanna",
+    "email": "jzheng34@eastsideprep.org",
+    "food": "Dessert",
+    "quantity": 1,
+    "total price": 6,
+    "date": "29-Nov",
+    "time": "11:45",
+    "category": "Lunch"
+  }
+]

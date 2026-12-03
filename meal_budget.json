@@ -1,0 +1,302 @@
+[
+  {
+    "Date":"11-10",
+    "Meal":"Lunch",
+    "Item":"Oreo, RK, Pandas, Brownie Bites, Madelines, Biscot (qty 2)",
+    "Amount":1.5
+  },
+  {
+    "Date":"11-10",
+    "Meal":"Lunch",
+    "Item":"Sandwich\/Wraps; Lunch",
+    "Amount":19.15
+  },
+  {
+    "Date":"11-09",
+    "Meal":"Lunch",
+    "Item":"Dessert 2.50; Lunch",
+    "Amount":13.15
+  },
+  {
+    "Date":"11-06",
+    "Meal":"Lunch",
+    "Item":"Oreo, RK, Pandas, Brownie Bites, Madelines, Biscot (qty 3)",
+    "Amount":2.25
+  },
+  {
+    "Date":"11-06",
+    "Meal":"Lunch",
+    "Item":"Lunch",
+    "Amount":10.65
+  },
+  {
+    "Date":"11-06",
+    "Meal":"Breakfast",
+    "Item":"Breakfast Sandwich",
+    "Amount":6.75
+  },
+  {
+    "Date":"11-05",
+    "Meal":"Lunch",
+    "Item":"Chips",
+    "Amount":1.5
+  },
+  {
+    "Date":"11-05",
+    "Meal":"Lunch",
+    "Item":"TR\/La Croix\/V8\/Gatorade",
+    "Amount":1.25
+  },
+  {
+    "Date":"11-05",
+    "Meal":"Lunch",
+    "Item":"Soup Cup; Lunch",
+    "Amount":14.65
+  },
+  {
+    "Date":"11-04",
+    "Meal":"Lunch",
+    "Item":"Dessert 2.50; Soup Cup; Lunch",
+    "Amount":17.15
+  },
+  {
+    "Date":"11-03",
+    "Meal":"Lunch",
+    "Item":"Sandwich\/Wraps",
+    "Amount":8.5
+  },
+  {
+    "Date":"11-02",
+    "Meal":"Lunch",
+    "Item":"Sandwich\/Wraps",
+    "Amount":8.5
+  },
+  {
+    "Date":"11-02",
+    "Meal":"Lunch",
+    "Item":"Soup Cup; Lunch",
+    "Amount":14.65
+  },
+  {
+    "Date":"10-30",
+    "Meal":"Lunch",
+    "Item":"Dessert 3.00; Lunch",
+    "Amount":13.65
+  },
+  {
+    "Date":"10-29",
+    "Meal":"Lunch",
+    "Item":"Oreo, RK, Pandas, Brownie Bites, Madelines, Biscot",
+    "Amount":0.75
+  },
+  {
+    "Date":"10-29",
+    "Meal":"Lunch",
+    "Item":"Hot Pockets",
+    "Amount":1.5
+  },
+  {
+    "Date":"10-29",
+    "Meal":"Lunch",
+    "Item":"TR\/La Croix\/V8\/Gatorade",
+    "Amount":1.25
+  },
+  {
+    "Date":"10-29",
+    "Meal":"Lunch",
+    "Item":"Lunch",
+    "Amount":10.65
+  },
+  {
+    "Date":"10-28",
+    "Meal":"Lunch",
+    "Item":"Lunch",
+    "Amount":10.65
+  },
+  {
+    "Date":"10-28",
+    "Meal":"Breakfast",
+    "Item":"Breakfast Sandwich",
+    "Amount":6.75
+  },
+  {
+    "Date":"10-27",
+    "Meal":"Lunch",
+    "Item":"Chips; Ice Cream Bar\/Cup\/Sandwich",
+    "Amount":2.75
+  },
+  {
+    "Date":"10-27",
+    "Meal":"Lunch",
+    "Item":"Beef Stick",
+    "Amount":2.0
+  },
+  {
+    "Date":"10-27",
+    "Meal":"Lunch",
+    "Item":"Lunch",
+    "Amount":10.65
+  },
+  {
+    "Date":"10-26",
+    "Meal":"Lunch",
+    "Item":"Dessert 2.50; Lunch",
+    "Amount":13.15
+  },
+  {
+    "Date":"10-21",
+    "Meal":"Lunch",
+    "Item":"Chips",
+    "Amount":1.5
+  },
+  {
+    "Date":"10-21",
+    "Meal":"Lunch",
+    "Item":"Dessert 2.00; Lunch",
+    "Amount":12.65
+  },
+  {
+    "Date":"10-20",
+    "Meal":"Lunch",
+    "Item":"Chips; Sandwich\/Wraps",
+    "Amount":10.0
+  },
+  {
+    "Date":"10-20",
+    "Meal":"Lunch",
+    "Item":"S.Pellegrino\/Juice\/Tea\/Hint; Lunch",
+    "Amount":12.65
+  },
+  {
+    "Date":"10-19",
+    "Meal":"Lunch",
+    "Item":"Hot Pockets",
+    "Amount":1.5
+  },
+  {
+    "Date":"10-19",
+    "Meal":"Lunch",
+    "Item":"Nutella & Breadsticks; Lunch",
+    "Amount":12.65
+  },
+  {
+    "Date":"10-16",
+    "Meal":"Lunch",
+    "Item":"Chips; Oreo, RK, Pandas, Brownie Bites, Madelines, Biscot",
+    "Amount":2.25
+  },
+  {
+    "Date":"10-16",
+    "Meal":"Lunch",
+    "Item":"Lunch",
+    "Amount":10.65
+  },
+  {
+    "Date":"10-15",
+    "Meal":"Lunch",
+    "Item":"Sandwich\/Wraps",
+    "Amount":8.5
+  },
+  {
+    "Date":"10-15",
+    "Meal":"Lunch",
+    "Item":"Dessert 2.00; Sandwich\/Wraps; S.Pellegrino\/Juice\/Tea\/Hint",
+    "Amount":12.5
+  },
+  {
+    "Date":"10-14",
+    "Meal":"Lunch",
+    "Item":"Chips",
+    "Amount":1.5
+  },
+  {
+    "Date":"10-14",
+    "Meal":"Lunch",
+    "Item":"Smoothies, Straw Lemonade, Vita, Fairlife; Lunch",
+    "Amount":14.9
+  },
+  {
+    "Date":"10-13",
+    "Meal":"Lunch",
+    "Item":"Sandwich\/Wraps; Lunch",
+    "Amount":19.15
+  },
+  {
+    "Date":"10-12",
+    "Meal":"Lunch",
+    "Item":"Ice Cream Bar\/Cup\/Sandwich",
+    "Amount":1.25
+  },
+  {
+    "Date":"10-12",
+    "Meal":"Lunch",
+    "Item":"Lunch",
+    "Amount":10.65
+  },
+  {
+    "Date":"10-08",
+    "Meal":"Lunch",
+    "Item":"Side Fish",
+    "Amount":6.0
+  },
+  {
+    "Date":"10-08",
+    "Meal":"Lunch",
+    "Item":"Lunch",
+    "Amount":10.65
+  },
+  {
+    "Date":"10-07",
+    "Meal":"Lunch",
+    "Item":"Lunch",
+    "Amount":10.65
+  },
+  {
+    "Date":"10-07",
+    "Meal":"Breakfast",
+    "Item":"Paper Cup- H\/C\/Tea\/Cider",
+    "Amount":1.5
+  },
+  {
+    "Date":"10-06",
+    "Meal":"Lunch",
+    "Item":"Hot Pockets",
+    "Amount":1.5
+  },
+  {
+    "Date":"10-06",
+    "Meal":"Lunch",
+    "Item":"Dessert 2.00; Lunch",
+    "Amount":12.65
+  },
+  {
+    "Date":"10-05",
+    "Meal":"Lunch",
+    "Item":"Lunch",
+    "Amount":10.65
+  },
+  {
+    "Date":"10-02",
+    "Meal":"Lunch",
+    "Item":"Lunch",
+    "Amount":10.65
+  },
+  {
+    "Date":"10-01",
+    "Meal":"Lunch",
+    "Item":"Chips",
+    "Amount":1.5
+  },
+  {
+    "Date":"10-01",
+    "Meal":"Lunch",
+    "Item":"Ice Cream Bar\/Cup\/Sandwich",
+    "Amount":1.25
+  },
+  {
+    "Date":"10-01",
+    "Meal":"Lunch",
+    "Item":"Sandwich\/Wraps",
+    "Amount":8.5
+  }
+]

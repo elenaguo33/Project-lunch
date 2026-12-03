@@ -1,0 +1,20 @@
+[
+  {
+    "email": "eguo33@eastsideprep.org",
+    "name": "Elena Guo",
+    "id": 123,
+    "balance": 200
+  },
+  {
+    "email": "vayala@eastsideprep.org",
+    "name": "Victoria",
+    "id": 124,
+    "balance": 201
+  },
+  {
+    "email": "aburst@eastsideprep.org",
+    "name": "Adriene",
+    "id": 125,
+    "balance": 202
+  }
+]

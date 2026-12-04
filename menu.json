@@ -1,0 +1,443 @@
+[
+  {
+    "id": "water",
+    "name": "Water",
+    "category": "Drinks",
+    "price": 0.50,
+    "emoji": "💧",
+    "description": "Cold purified bottled water",
+    "tags": ["Hydrating", "Budget Pick"]
+  },
+  {
+    "id": "sparkling_water",
+    "name": "Sparkling Water",
+    "category": "Drinks",
+    "price": 1.50,
+    "emoji": "🫧",
+    "description": "Crisp flavored sparkling water (La Croix)",
+    "tags": ["Zero Sugar", "Refreshing"]
+  },
+  {
+    "id": "tea",
+    "name": "Tea",
+    "category": "Drinks",
+    "price": 2.00,
+    "emoji": "🍵",
+    "description": "Chilled iced tea or hot brewed tea",
+    "tags": ["Popular", "Classic"]
+  },
+  {
+    "id": "chocolate_milk",
+    "name": "Chocolate Milk",
+    "category": "Drinks",
+    "price": 2.00,
+    "emoji": "🥛",
+    "description": "Creamy cold chocolate milk carton",
+    "tags": ["Calcium", "Classic"]
+  },
+  {
+    "id": "apple_juice",
+    "name": "Apple Juice",
+    "category": "Drinks",
+    "price": 2.25,
+    "emoji": "🧃",
+    "description": "100% pressed chilled apple juice",
+    "tags": ["Fruity", "Kid Favorite"]
+  },
+  {
+    "id": "gatorade",
+    "name": "Gatorade",
+    "category": "Drinks",
+    "price": 2.50,
+    "emoji": "⚡",
+    "description": "Electrolyte sports drink in rotating flavors",
+    "tags": ["Popular", "Sports"]
+  },
+  {
+    "id": "lemonade",
+    "name": "Lemonade",
+    "category": "Drinks",
+    "price": 2.50,
+    "emoji": "🍋",
+    "description": "Fresh sweet-and-tart cafeteria lemonade",
+    "tags": ["Refreshing", "Citrus"]
+  },
+  {
+    "id": "iced_coffee",
+    "name": "Iced Coffee",
+    "category": "Drinks",
+    "price": 3.50,
+    "emoji": "🧋",
+    "description": "Cold-brewed coffee lightly sweetened with milk",
+    "tags": ["Energy", "Cold"]
+  },
+  {
+    "id": "olipop",
+    "name": "Olipop",
+    "category": "Drinks",
+    "price": 4.00,
+    "emoji": "🥫",
+    "description": "Prebiotic craft soda in classic flavors",
+    "tags": ["Popular", "Prebiotic"]
+  },
+  {
+    "id": "berry_smoothie",
+    "name": "Berry Smoothie",
+    "category": "Drinks",
+    "price": 4.50,
+    "emoji": "🫐",
+    "description": "Blended strawberry, blueberry, and banana smoothie",
+    "tags": ["Fresh", "Fruit"]
+  },
+  {
+    "id": "string_cheese",
+    "name": "String Cheese",
+    "category": "Snacks",
+    "price": 1.25,
+    "emoji": "🧀",
+    "description": "Low-moisture mozzarella string cheese stick",
+    "tags": ["Protein", "Budget Pick"]
+  },
+  {
+    "id": "pretzels",
+    "name": "Pretzels",
+    "category": "Snacks",
+    "price": 1.75,
+    "emoji": "🥨",
+    "description": "Crunchy salted mini pretzel twists",
+    "tags": ["Crunchy", "Vegetarian"]
+  },
+  {
+    "id": "granola_bar",
+    "name": "Granola Bar",
+    "category": "Snacks",
+    "price": 1.75,
+    "emoji": "🌾",
+    "description": "Chewy oats and honey granola bar",
+    "tags": ["Energy", "Whole Grain"]
+  },
+  {
+    "id": "popcorn",
+    "name": "Popcorn",
+    "category": "Snacks",
+    "price": 2.00,
+    "emoji": "🍿",
+    "description": "Lightly salted sea-salt kettle popcorn bag",
+    "tags": ["Gluten-Free", "Light"]
+  },
+  {
+    "id": "goldfish",
+    "name": "Goldfish Crackers",
+    "category": "Snacks",
+    "price": 2.00,
+    "emoji": "🐟",
+    "description": "Baked cheddar snack crackers",
+    "tags": ["Classic", "Crunchy"]
+  },
+  {
+    "id": "chips",
+    "name": "Chips",
+    "category": "Snacks",
+    "price": 2.50,
+    "emoji": "🥔",
+    "description": "Kettle-cooked potato chips or tortilla chips",
+    "tags": ["Popular", "Crunchy"]
+  },
+  {
+    "id": "trail_mix",
+    "name": "Trail Mix",
+    "category": "Snacks",
+    "price": 3.00,
+    "emoji": "🥜",
+    "description": "Roasted nuts, raisins, and chocolate gems",
+    "tags": ["Protein", "Energy"]
+  },
+  {
+    "id": "nutella_breadsticks",
+    "name": "Nutella & Breadsticks",
+    "category": "Snacks",
+    "price": 3.00,
+    "emoji": "🍫",
+    "description": "Crispy breadsticks with hazelnut cocoa dip",
+    "tags": ["Sweet & Crunchy", "Popular"]
+  },
+  {
+    "id": "beef",
+    "name": "Beef",
+    "category": "Snacks",
+    "price": 4.00,
+    "emoji": "🥩",
+    "description": "Savory seasoned beef jerky / beef stick pack",
+    "tags": ["Popular", "High Protein"]
+  },
+  {
+    "id": "salami_cheese_box",
+    "name": "Salami & Cheese Box",
+    "category": "Snacks",
+    "price": 4.50,
+    "emoji": "🍱",
+    "description": "Sliced salami, cheddar cubes, and crackers",
+    "tags": ["High Protein", "Filling"]
+  },
+  {
+    "id": "mini_oreos",
+    "name": "Mini Oreo Pack",
+    "category": "Desserts & Treats",
+    "price": 1.50,
+    "emoji": "⚫",
+    "description": "Bite-sized chocolate sandwich cookies",
+    "tags": ["Sweet", "Budget Pick"]
+  },
+  {
+    "id": "rice_krispies",
+    "name": "Rice Krispies Treat",
+    "category": "Desserts & Treats",
+    "price": 1.75,
+    "emoji": "🟨",
+    "description": "Gooey marshmallow puffed-rice square",
+    "tags": ["Sweet", "Classic"]
+  },
+  {
+    "id": "cookies",
+    "name": "Cookies",
+    "category": "Desserts & Treats",
+    "price": 2.00,
+    "emoji": "🍪",
+    "description": "Warm freshly baked chocolate chip cookies",
+    "tags": ["Popular", "Fresh Baked"]
+  },
+  {
+    "id": "brownie_bite",
+    "name": "Brownie Bite",
+    "category": "Desserts & Treats",
+    "price": 2.25,
+    "emoji": "🟫",
+    "description": "Rich fudgy double-chocolate brownie square",
+    "tags": ["Chocolate", "Sweet"]
+  },
+  {
+    "id": "choc_chip_muffin",
+    "name": "Chocolate Chip Muffin",
+    "category": "Desserts & Treats",
+    "price": 2.75,
+    "emoji": "🧁",
+    "description": "Soft bakery-style muffin loaded with chocolate chips",
+    "tags": ["Bakery", "Filling"]
+  },
+  {
+    "id": "ice_cream",
+    "name": "Ice Cream",
+    "category": "Desserts & Treats",
+    "price": 3.00,
+    "emoji": "🍦",
+    "description": "Ice cream sandwich, bar, or scoop cup",
+    "tags": ["Popular", "Frozen"]
+  },
+  {
+    "id": "cinnamon_roll",
+    "name": "Cinnamon Roll",
+    "category": "Desserts & Treats",
+    "price": 3.25,
+    "emoji": "🌀",
+    "description": "Warm glazed cinnamon swirl roll",
+    "tags": ["Warm", "Bakery"]
+  },
+  {
+    "id": "yogurt_parfait",
+    "name": "Yogurt Berry Parfait",
+    "category": "Desserts & Treats",
+    "price": 3.75,
+    "emoji": "🍓",
+    "description": "Vanilla Greek yogurt layered with berries and granola",
+    "tags": ["Fresh", "Vegetarian"]
+  },
+  {
+    "id": "hash_browns",
+    "name": "Hash Browns",
+    "category": "Breakfast",
+    "price": 2.50,
+    "emoji": "🧇",
+    "description": "Golden crispy seasoned potato hash brown patty",
+    "tags": ["Hot", "Breakfast"]
+  },
+  {
+    "id": "oatmeal_cup",
+    "name": "Oatmeal Cup",
+    "category": "Breakfast",
+    "price": 3.00,
+    "emoji": "🥣",
+    "description": "Warm brown sugar maple oatmeal with toppings",
+    "tags": ["Warm", "Whole Grain"]
+  },
+  {
+    "id": "bagel_cream_cheese",
+    "name": "Bagel & Cream Cheese",
+    "category": "Breakfast",
+    "price": 3.50,
+    "emoji": "🥯",
+    "description": "Toasted plain or everything bagel with cream cheese",
+    "tags": ["Popular", "Vegetarian"]
+  },
+  {
+    "id": "waffle_syrup",
+    "name": "Waffle & Syrup",
+    "category": "Breakfast",
+    "price": 4.50,
+    "emoji": "🥞",
+    "description": "Warm Belgian-style waffle with maple syrup",
+    "tags": ["Hot", "Sweet"]
+  },
+  {
+    "id": "breakfast_burrito",
+    "name": "Breakfast Burrito",
+    "category": "Breakfast",
+    "price": 5.50,
+    "emoji": "🌯",
+    "description": "Scrambled eggs, cheddar, and potatoes in a warm tortilla",
+    "tags": ["Hot", "Filling"]
+  },
+  {
+    "id": "breakfast_sandwich",
+    "name": "Breakfast Sandwich",
+    "category": "Breakfast",
+    "price": 6.00,
+    "emoji": "🍳",
+    "description": "Egg, melted cheddar, and bacon on a toasted English muffin",
+    "tags": ["Hot", "Popular"]
+  },
+  {
+    "id": "pbj_sandwich",
+    "name": "PB&J Sandwich",
+    "category": "Sandwiches & Wraps",
+    "price": 4.50,
+    "emoji": "🥪",
+    "description": "Classic creamy peanut butter and strawberry jam on wheat",
+    "tags": ["Classic", "Budget Meal"]
+  },
+  {
+    "id": "grilled_cheese",
+    "name": "Grilled Cheese",
+    "category": "Sandwiches & Wraps",
+    "price": 5.50,
+    "emoji": "🧀",
+    "description": "Melted cheddar and provolone on golden toasted sourdough",
+    "tags": ["Hot", "Vegetarian"]
+  },
+  {
+    "id": "veggie_hummus_wrap",
+    "name": "Veggie Hummus Wrap",
+    "category": "Sandwiches & Wraps",
+    "price": 7.00,
+    "emoji": "🥬",
+    "description": "Roasted red pepper hummus, cucumber, spinach, and carrots",
+    "tags": ["Fresh", "Vegetarian"]
+  },
+  {
+    "id": "turkey_cheddar_sandwich",
+    "name": "Turkey & Cheddar Sandwich",
+    "category": "Sandwiches & Wraps",
+    "price": 7.50,
+    "emoji": "🥪",
+    "description": "Oven-roasted turkey, sharp cheddar, lettuce, and tomato",
+    "tags": ["High Protein", "Popular"]
+  },
+  {
+    "id": "caprese_panini",
+    "name": "Caprese Panini",
+    "category": "Sandwiches & Wraps",
+    "price": 7.50,
+    "emoji": "🍅",
+    "description": "Fresh mozzarella, basil pesto, and tomato pressed warm",
+    "tags": ["Hot", "Vegetarian"]
+  },
+  {
+    "id": "chicken_caesar_wrap",
+    "name": "Chicken Caesar Wrap",
+    "category": "Sandwiches & Wraps",
+    "price": 8.00,
+    "emoji": "🌯",
+    "description": "Grilled chicken, crisp romaine, parmesan, and Caesar dressing",
+    "tags": ["High Protein", "Popular"]
+  },
+  {
+    "id": "italian_sub",
+    "name": "Italian Sub",
+    "category": "Sandwiches & Wraps",
+    "price": 8.50,
+    "emoji": "🥖",
+    "description": "Salami, ham, provolone, lettuce, and vinaigrette on a hoagie",
+    "tags": ["Filling", "Chef Pick"]
+  },
+  {
+    "id": "hot_pocket",
+    "name": "Hot Pocket",
+    "category": "Hot Meals & Sides",
+    "price": 3.50,
+    "emoji": "🥟",
+    "description": "Crispy baked pepperoni & mozzarella pocket",
+    "tags": ["Hot", "Quick Bite"]
+  },
+  {
+    "id": "soup_cup",
+    "name": "Soup Cup",
+    "category": "Hot Meals & Sides",
+    "price": 4.00,
+    "emoji": "🍲",
+    "description": "Hot tomato basil or chicken noodle soup with crackers",
+    "tags": ["Hot", "Cozy"]
+  },
+  {
+    "id": "cheese_pizza_slice",
+    "name": "Cheese Pizza Slice",
+    "category": "Hot Meals & Sides",
+    "price": 4.50,
+    "emoji": "🍕",
+    "description": "Big New York-style hot mozzarella cheese slice",
+    "tags": ["Hot", "Vegetarian"]
+  },
+  {
+    "id": "pepperoni_pizza_slice",
+    "name": "Pepperoni Pizza Slice",
+    "category": "Hot Meals & Sides",
+    "price": 5.00,
+    "emoji": "🍕",
+    "description": "Crispy crust topped with marinara, mozzarella, and pepperoni",
+    "tags": ["Hot", "Popular"]
+  },
+  {
+    "id": "mac_and_cheese",
+    "name": "Mac & Cheese Bowl",
+    "category": "Hot Meals & Sides",
+    "price": 6.50,
+    "emoji": "🧀",
+    "description": "Creamy three-cheese baked macaroni bowl",
+    "tags": ["Hot", "Vegetarian"]
+  },
+  {
+    "id": "chicken_tenders_fries",
+    "name": "Chicken Tenders & Fries",
+    "category": "Hot Meals & Sides",
+    "price": 8.50,
+    "emoji": "🍗",
+    "description": "Crispy breaded chicken tenders with seasoned crinkle fries",
+    "tags": ["Hot", "Popular"]
+  },
+  {
+    "id": "teriyaki_rice_bowl",
+    "name": "Teriyaki Chicken Rice Bowl",
+    "category": "Hot Meals & Sides",
+    "price": 9.50,
+    "emoji": "🍚",
+    "description": "Glazed grilled teriyaki chicken over steamed jasmine rice and broccoli",
+    "tags": ["Hot", "High Protein"]
+  },
+  {
+    "id": "daily_hot_lunch",
+    "name": "Daily Hot Lunch Special",
+    "category": "Hot Meals & Sides",
+    "price": 10.50,
+    "emoji": "🍽️",
+    "description": "Chef's full hot entree plate with side salad and roll",
+    "tags": ["Hot", "Full Meal"]
+  }
+]

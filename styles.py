@@ -367,6 +367,12 @@ def inject_custom_css() -> None:
     )
 
 
+def _render_html(markup: str) -> None:
+    """Strip indentation & blank lines so Markdown never treats HTML/SVG as a code block."""
+    compact = "\n".join(line.strip() for line in markup.splitlines() if line.strip())
+    st.markdown(compact, unsafe_allow_html=True)
+
+
 def render_lunch_card(
     student_name: str,
     email: str,
@@ -386,7 +392,7 @@ def render_lunch_card(
 
     safe_name = html.escape(student_name)
     safe_email = html.escape(email)
-    st.markdown(
+    _render_html(
         f"""
         <div class="eps-card">
             <div class="eps-card-top">
@@ -403,8 +409,7 @@ def render_lunch_card(
                 <div class="eps-card-id">ID #{student_id:04d}</div>
             </div>
         </div>
-        """,
-        unsafe_allow_html=True,
+        """
     )
 
 
@@ -416,7 +421,7 @@ def render_menu_item_header(item: dict[str, Any]) -> None:
         f'<span class="menu-tag">{html.escape(t)}</span>'
         for t in item.get("tags", [])[:3]
     )
-    st.markdown(
+    _render_html(
         f"""
         <div class="menu-card-head">
             <div class="menu-emoji-badge">{item['emoji']}</div>
@@ -428,8 +433,7 @@ def render_menu_item_header(item: dict[str, Any]) -> None:
         </div>
         <div class="menu-desc">{safe_desc}</div>
         <div class="menu-tags">{tags_html}</div>
-        """,
-        unsafe_allow_html=True,
+        """
     )
 
 
@@ -456,19 +460,18 @@ def render_pixel_cart_header(
         (12, 2),
     ]
     visible_blocks = min(item_count, len(block_coords))
-    blocks_svg = ""
-    for i in range(visible_blocks):
-        bx, by = block_coords[i]
-        color = block_colors[i % len(block_colors)]
-        blocks_svg += f'<rect x="{bx}" y="{by}" width="2" height="2" fill="{color}" />'
+    blocks_svg = "".join(
+        f'<rect x="{block_coords[i][0]}" y="{block_coords[i][1]}" width="2" height="2" fill="{block_colors[i % len(block_colors)]}" />'
+        for i in range(visible_blocks)
+    )
 
     # Sparkle pixels when active
-    sparkles_svg = ""
-    if is_active:
-        sparkles_svg = (
-            '<rect class="pixel-spark" x="2" y="1" width="1" height="1" fill="#FACC15" />'
-            '<rect class="pixel-spark" x="15" y="1" width="1" height="1" fill="#38BDF8" />'
-        )
+    sparkles_svg = (
+        '<rect class="pixel-spark" x="2" y="1" width="1" height="1" fill="#FACC15" />'
+        '<rect class="pixel-spark" x="15" y="1" width="1" height="1" fill="#38BDF8" />'
+        if is_active
+        else ""
+    )
 
     # 10-block pixelated budget meter (cart_total relative to balance)
     total_blocks = 10
@@ -492,41 +495,36 @@ def render_pixel_cart_header(
         else "EMPTY • ADD ITEMS TO LOAD CART"
     )
 
-    # Include anim_tick as an HTML comment so Streamlit refreshes the DOM node and retriggers pixelMaterialize
-    st.markdown(
+    svg_markup = (
+        f'<svg class="{svg_cls}" width="72" height="54" viewBox="0 0 18 14" '
+        'shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg">'
+        f"{sparkles_svg}{blocks_svg}"
+        '<rect x="1" y="3" width="2" height="1" fill="#94A3B8" />'
+        '<rect x="3" y="4" width="1" height="2" fill="#94A3B8" />'
+        '<rect x="4" y="6" width="11" height="1" fill="#38BDF8" />'
+        '<rect x="4" y="7" width="1" height="3" fill="#38BDF8" />'
+        '<rect x="14" y="7" width="1" height="2" fill="#38BDF8" />'
+        '<rect x="5" y="9" width="9" height="1" fill="#38BDF8" />'
+        '<rect x="7" y="7" width="1" height="2" fill="#0EA5E9" />'
+        '<rect x="10" y="7" width="1" height="2" fill="#0EA5E9" />'
+        f'<rect class="{wheel_cls}" x="6" y="11" width="2" height="2" fill="#F8FAFC" />'
+        f'<rect class="{wheel_cls}" x="11" y="11" width="2" height="2" fill="#F8FAFC" />'
+        "</svg>"
+    )
+
+    _render_html(
         f"""
-        <!-- tick:{anim_tick} -->
-        <div class="pixel-cart-box">
+        <div class="pixel-cart-box" data-tick="{anim_tick}">
             <div class="pixel-cart-top">
                 <div>
                     <div class="pixel-cart-title">👾 PIXEL CART</div>
                     <div class="pixel-cart-sub">{status_text}</div>
                 </div>
-                <svg class="{svg_cls}" width="72" height="54" viewBox="0 0 18 14" shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg">
-                    {sparkles_svg}
-                    {blocks_svg}
-                    <!-- Handle -->
-                    <rect x="1" y="3" width="2" height="1" fill="#94A3B8" />
-                    <rect x="3" y="4" width="1" height="2" fill="#94A3B8" />
-                    <!-- Basket -->
-                    <rect x="4" y="6" width="11" height="1" fill="#38BDF8" />
-                    <rect x="4" y="7" width="1" height="3" fill="#38BDF8" />
-                    <rect x="14" y="7" width="1" height="2" fill="#38BDF8" />
-                    <rect x="5" y="9" width="9" height="1" fill="#38BDF8" />
-                    <!-- Grid inside basket -->
-                    <rect x="7" y="7" width="1" height="2" fill="#0EA5E9" />
-                    <rect x="10" y="7" width="1" height="2" fill="#0EA5E9" />
-                    <!-- Wheels -->
-                    <rect class="{wheel_cls}" x="6" y="11" width="2" height="2" fill="#F8FAFC" />
-                    <rect class="{wheel_cls}" x="11" y="11" width="2" height="2" fill="#F8FAFC" />
-                </svg>
+                {svg_markup}
             </div>
-            <div class="pixel-meter-track" title="Cart share of current balance">
-                {meter_blocks}
-            </div>
+            <div class="pixel-meter-track" title="Cart share of current balance">{meter_blocks}</div>
         </div>
-        """,
-        unsafe_allow_html=True,
+        """
     )
 
 
@@ -551,7 +549,7 @@ def render_daily_budget_card(
         pill_cls = ""
         pill_text = f"${remaining_today:.2f} LEFT TODAY"
 
-    st.markdown(
+    _render_html(
         f"""
         <div class="daily-budget-card {card_cls}">
             <div class="daily-budget-header">
@@ -564,6 +562,5 @@ def render_daily_budget_card(
                 <strong>{days_left} school day{'s' if days_left != 1 else ''}</strong>.
             </div>
         </div>
-        """,
-        unsafe_allow_html=True,
+        """
     )

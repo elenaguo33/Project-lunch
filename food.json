@@ -38,5 +38,137 @@
     "date": "29-Nov",
     "time": "11:45",
     "category": "Lunch"
+  },
+  {
+    "name": "Elena Guo",
+    "email": "eguo33@eastsideprep.org",
+    "food": "Water",
+    "quantity": 1,
+    "total price": 0.5,
+    "date": "2026-12-03",
+    "time": "16:42",
+    "category": "Drinks",
+    "type": "Purchase"
+  },
+  {
+    "name": "Elena Guo",
+    "email": "eguo33@eastsideprep.org",
+    "food": "Sparkling Water",
+    "quantity": 1,
+    "total price": 1.5,
+    "date": "2026-12-03",
+    "time": "16:42",
+    "category": "Drinks",
+    "type": "Purchase"
+  },
+  {
+    "name": "Elena Guo",
+    "email": "eguo33@eastsideprep.org",
+    "food": "Chocolate Milk",
+    "quantity": 1,
+    "total price": 2.0,
+    "date": "2026-12-03",
+    "time": "16:42",
+    "category": "Drinks",
+    "type": "Purchase"
+  },
+  {
+    "name": "Elena Guo",
+    "email": "eguo33@eastsideprep.org",
+    "food": "Granola Bar",
+    "quantity": 1,
+    "total price": 1.75,
+    "date": "2026-12-03",
+    "time": "16:42",
+    "category": "Snacks",
+    "type": "Purchase"
+  },
+  {
+    "name": "Elena Guo",
+    "email": "eguo33@eastsideprep.org",
+    "food": "Daily Hot Lunch Special",
+    "quantity": 1,
+    "total price": 10.5,
+    "date": "2026-12-03",
+    "time": "16:42",
+    "category": "Hot Meals & Sides",
+    "type": "Purchase"
+  },
+  {
+    "name": "Elena Guo",
+    "email": "eguo33@eastsideprep.org",
+    "food": "Card Top-Up (+$15.00)",
+    "quantity": 1,
+    "total price": 15.0,
+    "date": "2026-12-03",
+    "time": "16:43",
+    "category": "Deposit",
+    "type": "Deposit"
+  },
+  {
+    "name": "Elena Guo",
+    "email": "eguo33@eastsideprep.org",
+    "food": "Card Top-Up (+$10.00)",
+    "quantity": 1,
+    "total price": 10.0,
+    "date": "2026-12-03",
+    "time": "16:43",
+    "category": "Deposit",
+    "type": "Deposit"
+  },
+  {
+    "name": "Elena Guo",
+    "email": "eguo33@eastsideprep.org",
+    "food": "Card Top-Up (+$25.00)",
+    "quantity": 1,
+    "total price": 25.0,
+    "date": "2026-12-03",
+    "time": "16:43",
+    "category": "Deposit",
+    "type": "Deposit"
+  },
+  {
+    "name": "Elena Guo",
+    "email": "eguo33@eastsideprep.org",
+    "food": "Card Top-Up (+$25.00)",
+    "quantity": 1,
+    "total price": 25.0,
+    "date": "2026-12-03",
+    "time": "16:43",
+    "category": "Deposit",
+    "type": "Deposit"
+  },
+  {
+    "name": "Elena Guo",
+    "email": "eguo33@eastsideprep.org",
+    "food": "Card Top-Up (+$25.00)",
+    "quantity": 1,
+    "total price": 25.0,
+    "date": "2026-12-03",
+    "time": "16:43",
+    "category": "Deposit",
+    "type": "Deposit"
+  },
+  {
+    "name": "Elena Guo",
+    "email": "eguo33@eastsideprep.org",
+    "food": "Card Top-Up (+$25.00)",
+    "quantity": 1,
+    "total price": 25.0,
+    "date": "2026-12-03",
+    "time": "16:43",
+    "category": "Deposit",
+    "type": "Deposit"
+  },
+  {
+    "name": "Elena Guo",
+    "email": "eguo33@eastsideprep.org",
+    "food": "Card Top-Up (+$25.00)",
+    "quantity": 1,
+    "total price": 25.0,
+    "date": "2026-12-03",
+    "time": "16:43",
+    "category": "Deposit",
+    "type": "Deposit"
   }
 ]

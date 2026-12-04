@@ -3,18 +3,27 @@
     "email": "eguo33@eastsideprep.org",
     "name": "Elena Guo",
     "id": 123,
-    "balance": 200
+    "balance": 333.75,
+    "daily_budget": 12.5,
+    "weekly_budget": 60.0,
+    "low_balance_alert": 20.0
   },
   {
     "email": "vayala@eastsideprep.org",
     "name": "Victoria",
     "id": 124,
-    "balance": 201
+    "balance": 201.0,
+    "daily_budget": 12.0,
+    "weekly_budget": 60.0,
+    "low_balance_alert": 20.0
   },
   {
     "email": "aburst@eastsideprep.org",
     "name": "Adriene",
     "id": 125,
-    "balance": 202
+    "balance": 202.0,
+    "daily_budget": 12.0,
+    "weekly_budget": 60.0,
+    "low_balance_alert": 20.0
   }
 ]
